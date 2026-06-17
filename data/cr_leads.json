@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "generated": "2026-06-17",
+    "total": 0,
+    "with_phone": 0,
+    "note": "Run scripts/cr_leads/scrape_leads.py then process_leads.py to populate with real data."
+  },
+  "leads": []
+}

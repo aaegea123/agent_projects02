@@ -1,0 +1,8 @@
+{
+  "name": "pots-and-bowls-intelligence",
+  "version": "1.0.0",
+  "description": "Restaurant intelligence dashboard, chatbot, and leads scraper",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0"
+  }
+}

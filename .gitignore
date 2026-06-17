@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw Apify data (large, not committed)
+data/raw/*.json
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "restaurant_name": "Pots and Bowls",
+    "last_updated": "2026-06-17",
+    "total_reviews": 0,
+    "note": "Run scripts/pots_and_bowls/scrape.py then process_data.py to populate with real data."
+  },
+  "summary": {
+    "total_reviews": 0,
+    "avg_rating": 0,
+    "sentiment_score": 0,
+    "platforms": {}
+  },
+  "trends": [],
+  "themes": { "positive": [], "negative": [] },
+  "recommendations": [],
+  "reviews": []
+}

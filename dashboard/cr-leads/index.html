@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costa Rica Leads — Restaurants &amp; Hotels</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="css/leads.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="logo-icon">🇨🇷</span>
+      <span class="logo-text">CR Leads</span>
+    </div>
+    <nav>
+      <a href="#leads" class="nav-link active">Lead List</a>
+      <a href="#stats" class="nav-link">Stats</a>
+    </nav>
+    <div class="sidebar-footer">
+      <span id="last-updated">Loading...</span>
+      <a href="/" class="leads-link">← Dashboard</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top-bar">
+      <h1>Costa Rica Restaurant &amp; Hotel Leads</h1>
+      <button class="btn-chat" id="export-csv">⬇ Export CSV</button>
+    </header>
+
+    <!-- Stats -->
+    <section id="stats" class="section">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Leads</div>
+          <div class="kpi-value" id="stat-total">—</div>
+          <div class="kpi-sub">unique businesses</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">With Phone</div>
+          <div class="kpi-value" id="stat-phone">—</div>
+          <div class="kpi-sub">contactable leads</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Restaurants</div>
+          <div class="kpi-value" id="stat-restaurants">—</div>
+          <div class="kpi-sub">food businesses</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Hotels</div>
+          <div class="kpi-value" id="stat-hotels">—</div>
+          <div class="kpi-sub">accommodation</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section id="leads" class="section">
+      <h2>Lead List</h2>
+      <div class="reviews-controls">
+        <input type="text" id="search-leads" placeholder="Search by name, city, or owner..." />
+        <select id="filter-category">
+          <option value="">All categories</option>
+          <option value="restaurant">Restaurants</option>
+          <option value="hotel">Hotels</option>
+        </select>
+        <select id="filter-city">
+          <option value="">All cities</option>
+        </select>
+        <select id="filter-phone">
+          <option value="">All leads</option>
+          <option value="yes">With phone only</option>
+        </select>
+        <select id="filter-rating">
+          <option value="">Any rating</option>
+          <option value="4">4+ stars</option>
+          <option value="3">3+ stars</option>
+        </select>
+      </div>
+
+      <div class="leads-count" id="leads-count">Loading...</div>
+
+      <div class="reviews-table-wrap">
+        <table class="reviews-table leads-table">
+          <thead>
+            <tr>
+              <th>Business Name</th>
+              <th>Owner</th>
+              <th>Category</th>
+              <th>City</th>
+              <th>Phone</th>
+              <th>Rating</th>
+              <th>Links</th>
+              <th>Website</th>
+            </tr>
+          </thead>
+          <tbody id="leads-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/leads-app.js"></script>
+</body>
+</html>
